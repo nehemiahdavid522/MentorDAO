@@ -1,4 +1,3 @@
-
 ## Overview
 
 MentorDAO is a decentralized autonomous organization (DAO) that creates a verified expert network for online mentorship. The platform connects mentees with verified experts across various domains, enabling secure, transparent, and fair mentorship sessions through blockchain technology.
